@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- ============================================================
+       Muqadas Niaz | Portfolio
+       Web Developer & Graphic Designer
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>Muqadas Niaz | Web Developer &amp; Graphic Designer — Karachi, Pakistan</title>
+  <meta name="description" content="Muqadas Niaz is a Web Developer and Graphic Designer based in Karachi, Pakistan. Currently working at Groow Digital Studio. Specializing in responsive websites, e-commerce, PHP/MySQL, and graphic design." />
+  <meta name="keywords" content="Web Developer, Frontend Developer, PHP Developer, MySQL Developer, JavaScript Developer, Graphic Designer, Bootstrap Developer, Karachi, Pakistan, Muqadas Niaz, Groow Digital Studio" />
+  <meta name="author" content="Muqadas Niaz" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Muqadas Niaz | Web Developer &amp; Graphic Designer" />
+  <meta property="og:description" content="Web Developer at Groow Digital Studio and Graphic Designer crafting responsive websites and premium visual designs." />
+  <meta property="og:image"       content="assets/imgs/cv img.jpeg" />
+  <meta property="og:url"         content="" />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts — Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Inline: form feedback colours & back-to-top -->
+  <style>
+    #form-feedback {
+      display: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      margin-top: 14px;
+    }
+    .msg-success { background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.25); color: #4ade80; }
+    .msg-error   { background: rgba(239,68,68,0.12);  border: 1px solid rgba(239,68,68,0.25);  color: #f87171; }
+
+    #back-to-top {
+      display: none;
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 42px; height: 42px;
+      background: var(--accent, #3b82f6);
+      border: none; border-radius: 10px;
+      color: #fff; font-size: 1rem;
+      cursor: pointer; z-index: 999;
+      box-shadow: 0 6px 20px rgba(59,130,246,0.4);
+      transition: all 0.3s ease;
+      align-items: center; justify-content: center;
+    }
+    #back-to-top:hover { background: #2563eb; transform: translateY(-3px); }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       PRELOADER
+       ============================================================ -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo-wrap">
+        <div class="preloader-ring"></div>
+        <div class="preloader-glow"></div>
+        <div class="preloader-logo">
+          <div class="pl-circle">M</div>
+          <div class="pl-name">Muqadas<span>.</span></div>
+        </div>
+      </div>
+      <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+      <p class="preloader-tagline">Web Developer &amp; Graphic Designer</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+
+      <!-- Brand / Logo -->
+      <a class="navbar-brand navbar-brand-logo" href="#home">
+        <div class="brand-circle">M</div>
+        <div class="brand-text">Muqadas<span>.</span></div>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#graphic-design">Design</a></li>
+          <li class="nav-item"><a class="nav-link" href="#web-development">Web Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="home">
+    <!-- Background layers -->
+    <div class="hero-bg-layer">
+      <div class="orb-1"></div>
+      <div class="orb-2"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+
+    <div class="container position-relative" style="z-index:2;">
+      <div class="row align-items-center g-5">
+
+        <!-- Left: Text content -->
+        <div class="col-lg-6 order-2 order-lg-1">
+          <!-- Badge -->
+          <div class="hero-badge reveal">
+            <span class="pulse-dot"></span>
+            Available for Projects &amp; Opportunities
+          </div>
+
+          <!-- Name -->
+          <p class="hero-greeting reveal delay-1">Hello, I'm</p>
+          <h1 class="hero-name reveal delay-1">Muqadas Niaz</h1>
+
+          <!-- Typed roles -->
+          <div class="hero-typed-wrapper reveal delay-2">
+            <span id="typed-text"></span><span class="typed-cursor"></span>
+          </div>
+
+          <!-- Description -->
+          <p class="hero-description reveal delay-2">
+            Web Developer at <strong style="color:#3b82f6;">Groow Digital Studio</strong> and Graphic Designer —
+            building responsive websites, e-commerce platforms, and premium visual identities
+            that deliver real results for real clients.
+          </p>
+
+          <!-- CTA buttons -->
+          <div class="hero-btns reveal delay-3">
+            <a href="#projects" class="btn-accent">
+              <i class="fas fa-briefcase"></i> View My Projects
+            </a>
+            <a href="#contact" class="btn-outline-light-custom">
+              <i class="fas fa-envelope"></i> Contact Me
+            </a>
+            <a href="assets/cv/Muqadas_Niaz_CV done.pdf" download="Muqadas_Niaz_CV.pdf" class="btn-ghost"
+               title="Download CV">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+
+          <!-- Social links -->
+          <div class="hero-social reveal delay-4">
+            <span class="hero-social-label">Find me on</span>
+            <a href="https://linkedin.com/in/muqadas-niaz-458096398" target="_blank"
+               rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/nmuqadas706-arch/muqadas-niaz" target="_blank"
+               rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:muqadasniaz48@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://wa.me/923362565253" target="_blank"
+               rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Profile image -->
+        <div class="col-lg-6 order-1 order-lg-2 d-flex justify-content-center">
+          <div class="hero-img-container reveal delay-2">
+            <div class="hero-img-ring">
+              <div class="hero-img-inner">
+                <img src="assets/imgs/cv img.jpeg"
+                     alt="Muqadas Niaz — Web Developer &amp; Graphic Designer"
+                     loading="eager" />
+              </div>
+            </div>
+
+            <!-- Floating badges -->
+            <div class="float-badge float-badge-left">
+              <div class="fb-icon blue"><i class="fas fa-code"></i></div>
+              <div>
+                <p class="fb-label">Current Role</p>
+                <p class="fb-val">Web Developer</p>
+              </div>
+            </div>
+            <div class="float-badge float-badge-right">
+              <div class="fb-icon green"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <p class="fb-label">Status</p>
+                <p class="fb-val">Open to Work</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+       ============================================================ -->
+  <section id="about">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">About Me</div>
+        <h2 class="section-title reveal delay-1">Who <span class="accent">I Am</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          A passionate Web Developer and Graphic Designer from Karachi, Pakistan,
+          currently building digital products at Groow Digital Studio.
+        </p>
+      </div>
+
+      <div class="row align-items-center g-5">
+
+        <!-- Image column -->
+        <div class="col-lg-4 col-md-6 mx-auto mx-lg-0">
+          <div class="about-img-wrapper reveal-left">
+            <div class="about-img-frame">
+              <img src="assets/imgs/cv img.jpeg"
+                   alt="Muqadas Niaz profile photo"
+                   loading="lazy" />
+            </div>
+            <div class="about-img-badge">
+              <div class="badge-num">1<span style="font-size:1.1rem;">+</span></div>
+              <div class="badge-lbl">Years of<br>Experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="col-lg-8">
+          <div class="about-body reveal-right">
+            <p class="about-bio">
+              I'm a creative and detail-oriented <strong style="color:#f1f5f9;">Web Developer</strong> and
+              <strong style="color:#f1f5f9;">Graphic Designer</strong> currently working at
+              <strong style="color:#3b82f6;">Groow Digital Studio</strong>. I build
+              responsive websites and e-commerce platforms for real clients, specializing in front-end
+              development using <strong style="color:#3b82f6;">HTML5, CSS3, JavaScript, and Bootstrap</strong>,
+              combined with back-end skills in <strong style="color:#3b82f6;">PHP &amp; MySQL</strong>.
+            </p>
+            <p class="about-bio">
+              On the creative side, I offer professional <strong style="color:#f1f5f9;">graphic design,
+              social media posts, and visual branding</strong> — crafting compelling visuals that communicate
+              clearly and look premium. I bring both technical and creative skills to every project I work on.
+            </p>
+
+            <!-- Contact info -->
+            <div class="about-info-list">
+              <div class="about-info-item">
+                <div class="about-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <p class="about-info-label">Location</p>
+                  <p class="about-info-value">Karachi, Pakistan</p>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon"><i class="fas fa-building"></i></div>
+                <div>
+                  <p class="about-info-label">Current Employer</p>
+                  <p class="about-info-value">Groow Digital Studio</p>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <p class="about-info-label">Email</p>
+                  <p class="about-info-value">
+                    <a href="mailto:muqadasniaz48@gmail.com" style="color:inherit;">muqadasniaz48@gmail.com</a>
+                  </p>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <p class="about-info-label">Phone</p>
+                  <p class="about-info-value">+92 336 256 5253</p>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <div class="about-info-icon"><i class="fas fa-briefcase"></i></div>
+                <div>
+                  <p class="about-info-label">Availability</p>
+                  <p class="about-info-value" style="color:#22c55e;">Open to Freelance &amp; Full-time Opportunities</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="about-stats">
+              <div class="stat-box">
+                <span class="stat-num" data-target="1" data-suffix="+">1+</span>
+                <p class="stat-lbl">Years of Experience</p>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="10" data-suffix="+">10+</span>
+                <p class="stat-lbl">Projects Completed</p>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="5" data-suffix="+">5+</span>
+                <p class="stat-lbl">Happy Clients</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">My Skills</div>
+        <h2 class="section-title reveal delay-1">Technical <span class="accent">Expertise</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          Technologies and tools I work with to build websites, web applications, and visual designs.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Frontend -->
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="skill-card h-100">
+            <div class="skill-icon-wrap"><i class="fas fa-laptop-code"></i></div>
+            <h3 class="skill-card-title">Frontend Development</h3>
+            <p class="skill-card-desc">Building responsive, pixel-perfect interfaces</p>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fab fa-html5" style="color:#e34f26;margin-right:5px;"></i>HTML5</span>
+              <span class="skill-pill"><i class="fab fa-css3-alt" style="color:#1572b6;margin-right:5px;"></i>CSS3</span>
+              <span class="skill-pill"><i class="fab fa-js-square" style="color:#f7df1e;margin-right:5px;"></i>JavaScript</span>
+              <span class="skill-pill">jQuery</span>
+              <span class="skill-pill"><i class="fab fa-bootstrap" style="color:#7952b3;margin-right:5px;"></i>Bootstrap 5</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Responsive Web Design</span>
+              <span class="skill-pill">DOM Manipulation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="col-lg-3 col-md-6 reveal delay-1">
+          <div class="skill-card h-100">
+            <div class="skill-icon-wrap"><i class="fas fa-server"></i></div>
+            <h3 class="skill-card-title">Backend Development</h3>
+            <p class="skill-card-desc">Server-side logic and database management</p>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fab fa-php" style="color:#777bb4;margin-right:5px;"></i>PHP</span>
+              <span class="skill-pill"><i class="fas fa-database" style="color:#00758f;margin-right:5px;"></i>MySQL</span>
+              <span class="skill-pill">MySQLi</span>
+              <span class="skill-pill">CRUD Operations</span>
+              <span class="skill-pill">Database Design</span>
+              <span class="skill-pill">Authentication</span>
+              <span class="skill-pill">Admin Dashboards</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Version Control -->
+        <div class="col-lg-3 col-md-6 reveal delay-2">
+          <div class="skill-card h-100">
+            <div class="skill-icon-wrap"><i class="fas fa-code-branch"></i></div>
+            <h3 class="skill-card-title">Version Control</h3>
+            <p class="skill-card-desc">Managing code with industry-standard tools</p>
+            <div class="skill-pills">
+              <span class="skill-pill"><i class="fab fa-git-alt" style="color:#f05032;margin-right:5px;"></i>Git</span>
+              <span class="skill-pill"><i class="fab fa-github" style="margin-right:5px;"></i>GitHub</span>
+              <span class="skill-pill">Repositories</span>
+              <span class="skill-pill">Branching</span>
+              <span class="skill-pill">Commit History</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design -->
+        <div class="col-lg-3 col-md-6 reveal delay-3">
+          <div class="skill-card h-100">
+            <div class="skill-icon-wrap"><i class="fas fa-palette"></i></div>
+            <h3 class="skill-card-title">Graphic Design</h3>
+            <p class="skill-card-desc">Creating visual identities and social media content</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Graphic Designing</span>
+              <span class="skill-pill">Social Media Posts</span>
+              <span class="skill-pill">Logo Design</span>
+              <span class="skill-pill">Branding</span>
+              <span class="skill-pill">UI Design</span>
+              <span class="skill-pill">Canva</span>
+              <span class="skill-pill">Photoshop</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+
+      <!-- Languages -->
+      <div class="lang-row reveal delay-2">
+        <div class="lang-item">
+          <span class="lang-flag">🇬🇧</span>
+          <div>
+            <div class="lang-name">English</div>
+            <div class="lang-level">Professional</div>
+          </div>
+        </div>
+        <div class="lang-item">
+          <span class="lang-flag">🇵🇰</span>
+          <div>
+            <div class="lang-name">Urdu</div>
+            <div class="lang-level">Native</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WEB DEVELOPMENT PROJECTS SECTION
+       ============================================================ -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">Web Development</div>
+        <h2 class="section-title reveal delay-1">Web Development <span class="accent">Projects</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          Real client projects built as Web Developer at Groow Digital Studio and freelance work —
+          from e-commerce platforms to humanitarian and educational websites.
+        </p>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="filter-row reveal delay-1">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend / Full Stack</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      </div>
+
+      <!-- Projects grid -->
+      <div class="row g-4" id="projects-grid">
+
+        <!-- ── Project 1: MZH Solar Pakistan ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="ecommerce">
+          <div class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/imgs/MZH Solar Clean Energy Homepage.png"
+                   alt="MZH Solar Pakistan — Ecommerce Website / Solar Solutions"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Ecommerce · Solar Solutions</span>
+                <h4 class="cd-title">MZH Solar Pakistan</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Ecommerce Website / Solar Solutions</p>
+                  <h3 class="overlay-title">MZH Solar Pakistan</h3>
+                  <p class="overlay-desc">
+                    Developed a professional solar ecommerce website featuring solar panels, hybrid inverters,
+                    lithium batteries, coffee machines, electronic products, product categories, shopping cart,
+                    and solar quotation functionality.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Bootstrap</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://dear-chocolate-herring-99.hostingersite.com/" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 2: Mahd Al-Irshad Al-Islami ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal delay-1">
+            <div class="project-thumb">
+              <img src="assets/imgs/Mahd Al-Irshad Islamic Academy Homepage.png"
+                   alt="Mahd Al-Irshad Al-Islami — Educational / Islamic Institution Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Educational · Islamic Institution</span>
+                <h4 class="cd-title">Mahd Al-Irshad Al-Islami</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Educational / Islamic Institution Website</p>
+                  <h3 class="overlay-title">Mahd Al-Irshad Al-Islami</h3>
+                  <p class="overlay-desc">
+                    Developed a premium Islamic educational website for Mahd Al-Irshad Al-Islami,
+                    featuring madrasa information, Islamic education programs, Hifz-ul-Quran, student life,
+                    institutional history, boarding facilities, and student support information.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Bootstrap</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://madarsa-lemon.vercel.app/" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 3: MEO Care Organization ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal delay-2">
+            <div class="project-thumb">
+              <img src="assets/imgs/MeoCare Animal Welfare Homepage.png"
+                   alt="MEO Care Organization — NGO / Humanitarian Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">NGO · Humanitarian & Animal Welfare</span>
+                <h4 class="cd-title">MEO Care Organization</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">NGO / Humanitarian Website</p>
+                  <h3 class="overlay-title">MEO Care Organization</h3>
+                  <p class="overlay-desc">
+                    Developed a professional humanitarian and animal welfare website featuring food assistance
+                    programs, animal rescue and welfare, community partnerships, donation information,
+                    volunteer opportunities, and organizational transparency.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Bootstrap</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://meo-care.vercel.app/" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 4: Lexelite ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="backend">
+          <div class="project-card reveal delay-1">
+            <div class="project-thumb">
+              <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 02_04_33 PM.png"
+                   alt="Lexelite — Law Firm Booking Website"
+                   loading="lazy" />
+              <div class="card-default-banner">
+                <span class="cd-cat">Backend / Full Stack</span>
+                <h4 class="cd-title">Lexelite — Law Firm Booking</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Backend / Full Stack</p>
+                  <h3 class="overlay-title">Lexelite — Law Firm Booking</h3>
+                  <p class="overlay-desc">
+                    A full-stack web application for a law firm. Includes lawyer profiles, appointment
+                    booking, schedule management, user authentication, admin dashboard,
+                    and a complete MySQL database backend.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://github.com/nmuqadas706-arch/lawyer-website" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Project
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 5: Elara Beauty Studio ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal delay-2">
+            <div class="project-thumb">
+              <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 02_02_00 PM.png"
+                   alt="Elara Beauty Studio Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Frontend · Salon & Wellness</span>
+                <h4 class="cd-title">Elara Beauty Studio</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Frontend · Salon & Wellness</p>
+                  <h3 class="overlay-title">Elara Beauty Studio</h3>
+                  <p class="overlay-desc">
+                    A modern, responsive beauty salon and wellness website featuring services with pricing,
+                    expert team, filtered gallery, special offers, testimonials, and online appointment booking.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://elara-beauty-salon.netlify.app" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 6: Cosy Air Conditioner ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="ecommerce">
+          <div class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 01_52_43 PM.png"
+                   alt="Cosy Air Conditioner Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">E-Commerce · Brand Showcase</span>
+                <h4 class="cd-title">Cosy Air Conditioner</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">E-Commerce · Brand Showcase</p>
+                  <h3 class="overlay-title">Cosy Air Conditioner</h3>
+                  <p class="overlay-desc">
+                    A responsive e-commerce website for an air conditioner brand featuring product catalogs,
+                    pricing displays, brand navigation, comparison sections, and a clean modern UI.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">Bootstrap</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://cosy-premium-ac.netlify.app" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 7: Pro Resume Builder ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal delay-1">
+            <div class="project-thumb">
+              <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 02_28_51 PM.png"
+                   alt="Pro Resume Builder Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Frontend · Web App</span>
+                <h4 class="cd-title">Dynamic Resume Builder</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Frontend · Web App</p>
+                  <h3 class="overlay-title">Dynamic Resume Builder</h3>
+                  <p class="overlay-desc">
+                    A web application offering multiple resume templates with real-time live preview,
+                    dynamic content customization, intuitive layout controls, and export options.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://pro-resumebuilder.netlify.app/" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 8: Tic Tac Toe Fun Game ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal delay-2">
+            <div class="project-thumb">
+              <img src="assets/imgs/Screenshot 2026-07-08 173016.png"
+                   alt="Tic Tac Toe Fun Game Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Frontend · Interactive Game</span>
+                <h4 class="cd-title">Tic Tac Toe Fun Game</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Frontend · Interactive Game</p>
+                  <h3 class="overlay-title">Tic Tac Toe Fun Game</h3>
+                  <p class="overlay-desc">
+                    An interactive web game featuring match history tracking, performance analytics,
+                    clean dark UI, and smooth responsive gameplay across screen sizes.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://tictac-toe-fun-game.netlify.app" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 9: Luxe & Premium ── -->
+        <div class="col-lg-4 col-md-6 project-item" data-category="frontend">
+          <div class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/imgs/Screenshot 2026-09-06 143904.png"
+                   alt="Luxe & Premium Website"
+                   loading="lazy" />
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="card-default-banner">
+                <span class="cd-cat">Frontend · Luxury E-Commerce</span>
+                <h4 class="cd-title">Luxe &amp; Premium</h4>
+              </div>
+              <div class="project-overlay">
+                <div class="overlay-inner">
+                  <p class="overlay-cat">Frontend · Luxury E-Commerce</p>
+                  <h3 class="overlay-title">Luxe &amp; Premium</h3>
+                  <p class="overlay-desc">
+                    A modern luxury-focused fashion website designed with an elegant visual style,
+                    collections showcase, lookbook, and responsive browsing across devices.
+                  </p>
+                  <div class="overlay-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                  <div class="overlay-actions">
+                    <a href="https://luxeand-premium.netlify.app/" target="_blank"
+                       rel="noopener noreferrer" class="proj-btn primary">
+                      <i class="fas fa-external-link-alt"></i> View Live Website
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /projects-grid -->
+
+      <!-- View more hint -->
+      <div class="text-center mt-5 reveal">
+        <a href="https://github.com/nmuqadas706-arch/muqadas-niaz" target="_blank"
+           rel="noopener" class="btn-outline-light-custom">
+          <i class="fab fa-github"></i> View All on GitHub
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GRAPHIC DESIGN SECTION
+       ============================================================ -->
+  <section id="graphic-design">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">Creative Work</div>
+        <h2 class="section-title reveal delay-1">Graphic <span class="accent">Design Portfolio</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          Visual designs crafted with attention to detail — from social media posts and product graphics
+          to logos and promotional materials.
+        </p>
+      </div>
+
+      <!-- Design gallery -->
+      <div class="design-grid">
+
+        <!-- Design 1: Facewash Social Media Post (Simple Refreshing Facial Wash) -->
+        <div class="design-card reveal">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 03_09_26 PM.png"
+                 alt="Facewash — Social Media Post Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Social Media Post</span>
+              <h4 class="cd-title">Facewash — Social Media Post</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Social Media Post</span>
+                <h4 class="design-title">Facewash — Social Media Post</h4>
+                <p class="design-desc">Skincare product promotional post highlighting key benefits with clean typography and natural botanical elements.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 2: Coffee Shop Social Media Post -->
+        <div class="design-card reveal delay-1">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/WhatsApp Image 2026-09-04 at 11.24.21 PM.jpeg"
+                 alt="Coffee Shop — Social Media Post Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Social Media Post</span>
+              <h4 class="cd-title">Coffee Shop — Social Media Post</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Social Media Post</span>
+                <h4 class="design-title">Coffee Shop — Social Media Post</h4>
+                <p class="design-desc">Warm, inviting promotional post for a coffee shop featuring opening hours, product focus, and call-to-action.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 3: Herviva Glycine — Veggie Capsule -->
+        <div class="design-card reveal delay-2">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/herviva-glycine-post.jpg"
+                 alt="Herviva Pure Glycine — Veggie Capsule Social Media Post"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Social Media Post</span>
+              <h4 class="cd-title">Herviva Pure Glycine Post</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Social Media Post</span>
+                <h4 class="design-title">Herviva Pure Glycine — Veggie Capsule Post</h4>
+                <p class="design-desc">Promotional social media post for Herviva Pure Glycine veggie capsules crafted to communicate supplement benefits clearly.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 4: Bold Beauty — Lipstick Promotional Poster -->
+        <div class="design-card reveal delay-3">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/WhatsApp Image 2026-08-28 at 10.36.24 PM.jpeg"
+                 alt="Bold Beauty — Lipstick Promotional Poster"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Beauty Product Design</span>
+              <h4 class="cd-title">Bold Beauty — Lipstick Ad</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Beauty Product Design</span>
+                <h4 class="design-title">Bold Beauty — Lipstick Advertisement</h4>
+                <p class="design-desc">Eye-catching beauty product advertisement combining bold typography, elegant contrast, and product photography.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 5: Yumm! Bakery Social Media Design -->
+        <div class="design-card reveal delay-4">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/ChatGPT Image Sep 6, 2026, 02_59_12 PM.png"
+                 alt="Yumm! Bakery — Social Media Promotional Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Social Media Design</span>
+              <h4 class="cd-title">Yumm! Bakery — Social Media</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Social Media Design</span>
+                <h4 class="design-title">Yumm! Bakery — Social Media Advertisement</h4>
+                <p class="design-desc">Vibrant bakery promotional design featuring product visuals, custom typography, and call-to-action elements.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 6: Heaven on Earth — Landscaping Logo -->
+        <div class="design-card reveal">
+          <div class="design-img-wrap">
+            <img src="imges/heaven-on-earth-logo.jpg"
+                 alt="Heaven on Earth — Landscaping Logo Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Logo Design</span>
+              <h4 class="cd-title">Heaven on Earth — Logo</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Logo Design</span>
+                <h4 class="design-title">Heaven on Earth — Landscaping Logo</h4>
+                <p class="design-desc">Custom brand logo identity designed for a landscaping business with clean botanical aesthetics.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 7: Energy Drink Poster -->
+        <div class="design-card reveal delay-1">
+          <div class="design-img-wrap">
+            <img src="imges/energy-drink-poster.jpg"
+                 alt="Energy Drink — Product Poster Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Product Design</span>
+              <h4 class="cd-title">Fresh Energy Drink — Poster</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Product Design</span>
+                <h4 class="design-title">Fresh Energy Drink — Product Poster</h4>
+                <p class="design-desc">Dynamic product promotional poster designed with energetic composition and vibrant visual contrast.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 8: Nexora Studio — Brand Logo Identity -->
+        <div class="design-card reveal delay-2">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/nexora-studio-logo.png"
+                 alt="Nexora Studio — Brand Logo Identity Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Brand Identity · Logo Design</span>
+              <h4 class="cd-title">Nexora Studio — Brand Logo</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Brand Identity · Logo</span>
+                <h4 class="design-title">Nexora Studio — Brand Identity</h4>
+                <p class="design-desc">Modern geometric brand logo identity designed for Nexora Studio featuring minimalist aesthetics, bold iconography, and distinct brand positioning.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 9: Nexora Studio — Promotional Poster -->
+        <div class="design-card reveal delay-3">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/nexora-studio-promotion.png"
+                 alt="Nexora Studio — Promotional Poster Graphic Design"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Promotional Design · Poster</span>
+              <h4 class="cd-title">Nexora Studio — Promotion Poster</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Promotional Design · Poster</span>
+                <h4 class="design-title">Nexora Studio — Promotion Poster</h4>
+                <p class="design-desc">Comprehensive promotional poster designed for Nexora Studio showcasing creative services, structured visual hierarchy, and compelling branding layout.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design 10: Step Into Style — Sneakers Product Ad -->
+        <div class="design-card reveal">
+          <div class="design-img-wrap">
+            <img src="assets/imgs/step-into-style-shoes.jpg"
+                 alt="Step Into Style — Sneakers Product Advertisement Poster"
+                 loading="lazy" />
+            <div class="card-default-banner">
+              <span class="cd-cat">Product Ad · Footwear</span>
+              <h4 class="cd-title">Step Into Style — Sneakers Ad</h4>
+            </div>
+            <div class="design-img-overlay">
+              <div class="design-overlay-content">
+                <span class="design-cat-tag">Product Advertising · Footwear</span>
+                <h4 class="design-title">Step Into Style — Sneakers Ad</h4>
+                <p class="design-desc">High-impact product promotional poster for modern footwear featuring dramatic neon blue lighting, bold typography, and sleek commercial presentation.</p>
+                <div class="design-action-btn">
+                  <span class="proj-btn primary"><i class="fas fa-search-plus"></i> View Full Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /design-grid -->
+
+      <p class="text-center mt-4 reveal" style="font-size:0.82rem;color:var(--text-muted);">
+        Click any design to view it in full detail. More work available on request.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WEB DEVELOPMENT PROJECTS SECTION (Client Portfolios)
+       ============================================================ -->
+  <section id="web-development">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">Client Websites</div>
+        <h2 class="section-title reveal delay-1">WEB DEVELOPMENT <span class="accent">PROJECTS</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          Digital Experiences Designed &amp; Developed for Clients.
+        </p>
+      </div>
+
+      <div class="row g-4" id="web-client-grid">
+
+        <!-- ── Project 01: M. Ishaq Profile ── -->
+        <div class="col-lg-4 col-md-6 col-12 client-web-item">
+          <div class="client-web-card reveal">
+            <!-- BEFORE HOVER: Image Preview & Default Banner -->
+            <div class="cwc-thumb">
+              <span class="cwc-number">01</span>
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="cwc-image-canvas">
+                <img src="assets/imgs/m-ishaq-preview.svg"
+                     alt="M. Ishaq Profile — Personal Portfolio Website"
+                     loading="lazy" />
+              </div>
+              <div class="cwc-default-banner">
+                <span class="cwc-default-cat">Personal Portfolio</span>
+                <h3 class="cwc-default-title">M. Ishaq Profile</h3>
+                <span class="cwc-hover-hint"><i class="fas fa-arrow-right"></i> View Details</span>
+              </div>
+            </div>
+
+            <!-- AFTER HOVER: Interactive Overlay -->
+            <div class="cwc-hover-overlay">
+              <div class="cwc-hover-inner">
+                <div class="cwc-hover-top">
+                  <span class="cwc-cat">Project 01 · Personal Portfolio</span>
+                  <h4 class="cwc-hover-title">M. Ishaq Profile</h4>
+                  <p class="cwc-desc">
+                    A personalized portfolio website designed and developed for M. Ishaq, featuring professional background highlights, skills breakdown, responsive project showcases, and direct contact options.
+                  </p>
+                  <div class="cwc-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Netlify</span>
+                  </div>
+                </div>
+                <div class="cwc-actions">
+                  <a href="https://m-ishaq-profile1.netlify.app/" target="_blank"
+                     rel="noopener noreferrer" class="cwc-btn">
+                    <i class="fas fa-external-link-alt"></i> View Live Website
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 02: Muhammad Nabeel Portfolio ── -->
+        <div class="col-lg-4 col-md-6 col-12 client-web-item">
+          <div class="client-web-card reveal delay-1">
+            <!-- BEFORE HOVER: Image Preview & Default Banner -->
+            <div class="cwc-thumb">
+              <span class="cwc-number">02</span>
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="cwc-image-canvas">
+                <img src="assets/imgs/mhmd-nabeel-preview.svg"
+                     alt="Muhammad Nabeel Portfolio — Personal Portfolio Website"
+                     loading="lazy" />
+              </div>
+              <div class="cwc-default-banner">
+                <span class="cwc-default-cat">Personal Portfolio</span>
+                <h3 class="cwc-default-title">Muhammad Nabeel Portfolio</h3>
+                <span class="cwc-hover-hint"><i class="fas fa-arrow-right"></i> View Details</span>
+              </div>
+            </div>
+
+            <!-- AFTER HOVER: Interactive Overlay -->
+            <div class="cwc-hover-overlay">
+              <div class="cwc-hover-inner">
+                <div class="cwc-hover-top">
+                  <span class="cwc-cat">Project 02 · Personal Portfolio</span>
+                  <h4 class="cwc-hover-title">Muhammad Nabeel Portfolio</h4>
+                  <p class="cwc-desc">
+                    A sleek personal portfolio website created for Muhammad Nabeel, presenting interactive UI components, curated project highlights, sleek aesthetic themes, and seamless cross-device responsiveness.
+                  </p>
+                  <div class="cwc-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Netlify</span>
+                  </div>
+                </div>
+                <div class="cwc-actions">
+                  <a href="https://mhmd-nabeel-pf.netlify.app/" target="_blank"
+                     rel="noopener noreferrer" class="cwc-btn">
+                    <i class="fas fa-external-link-alt"></i> View Live Website
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Project 03: Ali Salar Portfolio ── -->
+        <div class="col-lg-4 col-md-6 col-12 client-web-item">
+          <div class="client-web-card reveal delay-2">
+            <!-- BEFORE HOVER: Image Preview & Default Banner -->
+            <div class="cwc-thumb">
+              <span class="cwc-number">03</span>
+              <span class="live-badge"><span class="live-dot"></span>Live</span>
+              <div class="cwc-image-canvas">
+                <img src="assets/imgs/ali-salar-preview.svg"
+                     alt="Ali Salar Portfolio — Personal Portfolio Website"
+                     loading="lazy" />
+              </div>
+              <div class="cwc-default-banner">
+                <span class="cwc-default-cat">Personal Portfolio</span>
+                <h3 class="cwc-default-title">Ali Salar Portfolio</h3>
+                <span class="cwc-hover-hint"><i class="fas fa-arrow-right"></i> View Details</span>
+              </div>
+            </div>
+
+            <!-- AFTER HOVER: Interactive Overlay -->
+            <div class="cwc-hover-overlay">
+              <div class="cwc-hover-inner">
+                <div class="cwc-hover-top">
+                  <span class="cwc-cat">Project 03 · Personal Portfolio</span>
+                  <h4 class="cwc-hover-title">Ali Salar Portfolio</h4>
+                  <p class="cwc-desc">
+                    A high-impact animated portfolio website crafted for Ali Salar, featuring engaging visual elements, structured showcase galleries, elegant typography, and fast performance.
+                  </p>
+                  <div class="cwc-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Vercel</span>
+                  </div>
+                </div>
+                <div class="cwc-actions">
+                  <a href="https://ali-salar.vercel.app/" target="_blank"
+                     rel="noopener noreferrer" class="cwc-btn">
+                    <i class="fas fa-external-link-alt"></i> View Live Website
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE & EDUCATION SECTION
+       ============================================================ -->
+  <section id="experience">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">My Journey</div>
+        <h2 class="section-title reveal delay-1">Experience &amp; <span class="accent">Education</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          My professional path and academic background that shaped my skills.
+        </p>
+      </div>
+
+      <div class="row g-5">
+
+        <!-- Experience Column -->
+        <div class="col-lg-6 reveal-left">
+          <div class="exp-edu-col">
+            <h3 class="exp-edu-col-title">
+              <div class="col-icon"><i class="fas fa-briefcase"></i></div>
+              Professional Experience
+            </h3>
+
+            <div class="timeline">
+
+              <!-- Exp 1: Groow Digital Studio -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">Current</span>
+                  <h4 class="tl-title">Web Developer</h4>
+                  <p class="tl-org">Groow Digital Studio</p>
+                  <div class="tl-desc">
+                    <ul>
+                      <li>Building client websites including MZH Solar, Meo Care Organization, and Madarsa</li>
+                      <li>Developing responsive, modern UIs using HTML5, CSS3, Bootstrap &amp; JavaScript</li>
+                      <li>Collaborating with the studio team to deliver professional digital products</li>
+                      <li>Maintaining and updating client websites and web applications</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Exp 2: Graphic Designer -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">Freelance — Karachi, Pakistan</span>
+                  <h4 class="tl-title">Graphic Designer &amp; Social Media</h4>
+                  <p class="tl-org">Freelance</p>
+                  <div class="tl-desc">
+                    <ul>
+                      <li>Created social media posts &amp; product ads including Step Into Style Sneakers, Nexora Studio, Herviva Glycine, Facewash, Coffee Shop, Bold Beauty, and Yumm! Bakery</li>
+                      <li>Designed logos, brand identities, banners, posters, flyers, and business cards</li>
+                      <li>Handled social media content tasks, captions, and consistent visual branding</li>
+                      <li>Produced promotional visuals using Canva &amp; Photoshop</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Exp 3: Teacher -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">08/2024 — 01/2025</span>
+                  <h4 class="tl-title">Teacher</h4>
+                  <p class="tl-org">Rohan Public School, Karachi</p>
+                  <div class="tl-desc">
+                    <ul>
+                      <li>Delivered instruction on fundamental web development concepts to students</li>
+                      <li>Designed interactive educational materials to support effective learning</li>
+                      <li>Encouraged collaboration and student participation</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- /timeline -->
+          </div>
+        </div>
+
+        <!-- Education Column -->
+        <div class="col-lg-6 reveal-right">
+          <div class="exp-edu-col">
+            <h3 class="exp-edu-col-title">
+              <div class="col-icon"><i class="fas fa-graduation-cap"></i></div>
+              Education
+            </h3>
+
+            <div class="timeline">
+
+              <!-- Edu 1: ADSE -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">01/2025 — 01/2028</span>
+                  <h4 class="tl-title">ADSE — Aptech Certified Diploma in Software Engineering</h4>
+                  <p class="tl-org">Aptech Computer Education, Karachi</p>
+                  <div class="tl-desc">
+                    Pursuing an industry-recognized diploma in software engineering, covering
+                    web development, programming fundamentals, databases, and professional
+                    development practices.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Edu 2: FSC -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">Completed</span>
+                  <h4 class="tl-title">FSC Intermediate — Pre-Engineering</h4>
+                  <p class="tl-org">Govt Girls Degree College</p>
+                  <div class="tl-desc">
+                    Completed intermediate studies with a focus on Pre-Engineering subjects,
+                    building a strong analytical and logical foundation.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Edu 3: SSC -->
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                  <span class="tl-period">Completed</span>
+                  <h4 class="tl-title">SSC Matriculation — Science</h4>
+                  <p class="tl-org">Rohaan Public School</p>
+                  <div class="tl-desc">
+                    Completed secondary school certification in Science, developing core
+                    academic and problem-solving skills.
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- /timeline -->
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag reveal">Get In Touch</div>
+        <h2 class="section-title reveal delay-1">Let's Work <span class="accent">Together</span></h2>
+        <div class="section-line reveal delay-1"></div>
+        <p class="section-subtitle reveal delay-2">
+          Have a project in mind, need a website, or looking for a graphic designer?
+          I'd love to hear from you.
+        </p>
+      </div>
+
+      <!-- Contact info cards -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4 reveal">
+          <div class="contact-info-card">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <p class="ci-label">Email</p>
+            <p class="ci-value">
+              <a href="mailto:muqadasniaz48@gmail.com">muqadasniaz48@gmail.com</a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal delay-1">
+          <div class="contact-info-card">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <p class="ci-label">Phone / WhatsApp</p>
+            <p class="ci-value">
+              <a href="https://wa.me/923362565253" target="_blank" rel="noopener">+92 336 256 5253</a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal delay-2">
+          <div class="contact-info-card">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <p class="ci-label">Location</p>
+            <p class="ci-value">Karachi, Pakistan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social links row -->
+      <div class="contact-social-row mb-5 reveal">
+        <a href="https://linkedin.com/in/muqadas-niaz-458096398" target="_blank"
+           rel="noopener" class="contact-social-link">
+          <i class="fab fa-linkedin-in"></i> LinkedIn
+        </a>
+        <a href="https://github.com/nmuqadas706-arch/muqadas-niaz" target="_blank"
+           rel="noopener" class="contact-social-link">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="mailto:muqadasniaz48@gmail.com" class="contact-social-link">
+          <i class="fas fa-envelope"></i> Email
+        </a>
+        <a href="https://wa.me/923362565253" target="_blank"
+           rel="noopener" class="contact-social-link">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+
+      <!-- Contact form -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="contact-form-wrap">
+            <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:6px;">Send a Message</h3>
+            <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:28px;">
+              Fill out the form below and I'll get back to you as soon as possible.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-lbl" for="cf-name">Full Name <span style="color:#f87171;">*</span></label>
+                    <input type="text" id="cf-name" class="form-inp"
+                           placeholder="Your full name" required />
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-lbl" for="cf-email">Email Address <span style="color:#f87171;">*</span></label>
+                    <input type="email" id="cf-email" class="form-inp"
+                           placeholder="your@email.com" required />
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-lbl" for="cf-subject">Subject <span style="color:#f87171;">*</span></label>
+                <input type="text" id="cf-subject" class="form-inp"
+                       placeholder="e.g. Website Development Inquiry" required />
+              </div>
+              <div class="form-group">
+                <label class="form-lbl" for="cf-message">Message <span style="color:#f87171;">*</span></label>
+                <textarea id="cf-message" class="form-inp"
+                          placeholder="Tell me about your project or inquiry…" required></textarea>
+              </div>
+
+              <!-- Form feedback -->
+              <div id="form-feedback"></div>
+
+              <button type="submit" id="cf-submit" class="btn-accent w-100 mt-2"
+                      style="justify-content:center;padding:14px;">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+
+              <p class="form-note-text">
+                <i class="fas fa-info-circle" style="color:var(--accent);"></i>
+                This form currently saves your message on the frontend.
+                To enable email delivery, connect it to a PHP backend or a service like Formspree.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center justify-content-between g-4">
+
+        <!-- Brand -->
+        <div class="col-md-4 text-center text-md-start">
+          <div class="footer-brand">
+            <div class="footer-brand-name">Muqadas <span>Niaz</span></div>
+            <p class="footer-brand-tagline">
+              Web Developer · PHP &amp; MySQL Developer<br>Graphic Designer · Groow Digital Studio
+            </p>
+          </div>
+        </div>
+
+        <!-- Nav links (footer) -->
+        <div class="col-md-4 text-center d-none d-md-block">
+          <nav style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+            <a href="#home"           style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Home</a>
+            <a href="#about"          style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">About</a>
+            <a href="#skills"         style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Skills</a>
+            <a href="#projects"       style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Work</a>
+            <a href="#graphic-design" style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Design</a>
+            <a href="#web-development" style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Web Projects</a>
+            <a href="#experience"     style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Experience</a>
+            <a href="#contact"        style="font-size:0.8rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='var(--text-muted)'">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Social icons -->
+        <div class="col-md-4 d-flex justify-content-center justify-content-md-end">
+          <div class="footer-links">
+            <a href="https://linkedin.com/in/muqadas-niaz-458096398" target="_blank"
+               rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/nmuqadas706-arch/muqadas-niaz" target="_blank"
+               rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:muqadasniaz48@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/923362565253" target="_blank"
+               rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <p class="footer-copy text-center">
+        &copy; 2026 Muqadas Niaz. All rights reserved. &nbsp;|&nbsp;
+        Built with HTML5, CSS3, Bootstrap 5, JavaScript &amp; jQuery.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX MODAL
+       ============================================================ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lb-inner" id="lb-inner-content">
+      <button id="lb-close" class="lb-close" aria-label="Close lightbox">
+        <i class="fas fa-times"></i>
+      </button>
+      <img id="lb-img" src="" alt="" />
+      <p class="lb-caption">
+        <span id="lb-title"></span>
+        &nbsp;—&nbsp;
+        <span id="lb-cat" style="color:var(--accent);"></span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <button id="back-to-top" title="Back to top" style="display:flex;">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- Bootstrap 5 Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
